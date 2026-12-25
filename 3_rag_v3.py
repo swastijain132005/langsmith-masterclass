@@ -1,5 +1,7 @@
 # pip install -U langchain langchain-openai langchain-community faiss-cpu pypdf python-dotenv langsmith
 
+//solved problem about embeddings storage
+
 import os
 from dotenv import load_dotenv
 
