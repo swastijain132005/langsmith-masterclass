@@ -1,5 +1,6 @@
 # pip install -U langchain langchain-openai langchain-community faiss-cpu pypdf python-dotenv langsmith
 
+solved problem about tracing 
 import os
 from dotenv import load_dotenv
 
